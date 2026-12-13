@@ -1,0 +1,9 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+run_steps.py addurls-records: UnstreamableAssetsError: 19 assets have no SHA-256 digest or no blob on S3, so they cannot be streamed: ['sub-j16/sub-j16_ses-j16-20210711_behavior+ecephys+image.nwb', 'sub-j16/sub-j16_ses-j16-20210709_behavior+ecephys+image.nwb', 'sub-Senor/sub-Senor_ses-senor-20201105_behavior+ecephys+image.nwb', 'sub-j16/sub-j16_ses-j16-20210706_behavior+ecephys+image.nwb', 'sub-Senor/sub-Senor_ses-senor-20201103_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210403_behavior+ecephys+image.nwb', 'sub-j16/sub-j16_ses-j16-20210713_behavior+ecephys+image.nwb', 'sub-Senor/sub-Senor_ses-senor-20201101_behavior+ecephys+image.nwb', 'sub-peanut/sub-peanut_ses-peanut-20201201_behavior+ecephys+image.nwb', 'sub-j16/sub-j16_ses-j16-20210707_behavior+ecephys+image.nwb', 'sub-peanut/sub-peanut_ses-peanut-20201127_behavior+ecephys+image.nwb', 'sub-peanut/sub-peanut_ses-peanut-20201125_behavior+ecephys+image.nwb', 'sub-j16/sub-j16_ses-j16-20210708_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210330_behavior+ecephys+image.nwb', 'sub-peanut/sub-peanut_ses-peanut-20201129_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210331_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210328_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210402_behavior+ecephys+image.nwb', 'sub-wilbur/sub-wilbur_ses-wilbur-20210329_behavior+ecephys+image.nwb']
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
